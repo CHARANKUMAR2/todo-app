@@ -1,0 +1,170 @@
+/* ============================= */
+/* Base Reset */
+/* ============================= */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ============================= */
+/* Page Layout */
+/* ============================= */
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 4rem;
+}
+
+/* ============================= */
+/* App Container */
+/* ============================= */
+.app {
+  background: #ffffff;
+  width: 100%;
+  max-width: 520px;
+
+  padding: 1.5rem;
+  border-radius: 14px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ============================= */
+/* Input + Button Row */
+/* ============================= */
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* ============================= */
+/* Input Field */
+/* ============================= */
+#todo-input {
+  flex: 1;
+  padding: 0.65rem 1rem;
+
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#todo-input::placeholder {
+  color: #9ca3af;
+}
+
+#todo-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* ============================= */
+/* Add Button */
+/* ============================= */
+#add-button {
+  padding: 0.65rem 1.3rem;
+
+  background: #6366f1;
+  color: #ffffff;
+
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#add-button:hover {
+  background: #4f46e5;
+}
+
+#add-button:active {
+  transform: scale(0.96);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15) inset;
+}
+
+/* ============================= */
+/* Todo List */
+/* ============================= */
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+/* ============================= */
+/* Todo Item */
+/* ============================= */
+#todo-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  padding: 0.7rem 0.9rem;
+  margin-bottom: 0.6rem;
+
+  background: #f9fafb;
+  border-radius: 12px;
+
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#todo-list li:hover {
+  background: #f3f4f6;
+  transform: translateY(-1px);
+}
+
+/* ============================= */
+/* Checkbox */
+/* ============================= */
+#todo-list input[type="checkbox"] {
+  accent-color: #6366f1;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* Todo Text */
+/* ============================= */
+#todo-list span {
+  flex: 1;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+/* ============================= */
+/* Completed Todo */
+/* ============================= */
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* ============================= */
+/* Delete Button */
+/* ============================= */
+#todo-list button {
+  background: transparent;
+  border: none;
+
+  color: #ef4444;
+  font-size: 0.85rem;
+
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+#todo-list button:hover {
+  color: #b91c1c;
+}
